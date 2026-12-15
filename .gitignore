@@ -1,0 +1,6 @@
+python/.device_cache.json
+__pycache__/
+*.pyc
+incl/connect.incl
+python/db.py
+incl/connect_trucks.incl
